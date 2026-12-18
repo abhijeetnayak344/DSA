@@ -231,6 +231,7 @@ Every problem is an opportunity to improve my understanding of:
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/abhijeetnayak344/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/abhijeetnayak344/DSA/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2235-add-two-integers](https://github.com/abhijeetnayak344/DSA/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/abhijeetnayak344/DSA/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/abhijeetnayak344/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/abhijeetnayak344/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/abhijeetnayak344/DSA/tree/master/3524-find-x-value-of-array-i) |
@@ -497,6 +498,7 @@ Every problem is an opportunity to improve my understanding of:
 | ------- |
 | [0204-count-primes](https://github.com/abhijeetnayak344/DSA/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/abhijeetnayak344/DSA/tree/master/1201-ugly-number-iii) |
+| [2413-smallest-even-multiple](https://github.com/abhijeetnayak344/DSA/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/abhijeetnayak344/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Primality Test
 |  |
