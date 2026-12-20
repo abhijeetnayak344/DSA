@@ -278,6 +278,7 @@ Every problem is an opportunity to improve my understanding of:
 | [1992-find-all-groups-of-farmland](https://github.com/abhijeetnayak344/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abhijeetnayak344/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/abhijeetnayak344/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/abhijeetnayak344/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/abhijeetnayak344/DSA/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/abhijeetnayak344/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/abhijeetnayak344/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -391,6 +392,7 @@ Every problem is an opportunity to improve my understanding of:
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/abhijeetnayak344/DSA/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/abhijeetnayak344/DSA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/abhijeetnayak344/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/abhijeetnayak344/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/abhijeetnayak344/DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Breadth-First Search
 |  |
@@ -555,6 +557,7 @@ Every problem is an opportunity to improve my understanding of:
 ## Monotonic Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/abhijeetnayak344/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/abhijeetnayak344/DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
