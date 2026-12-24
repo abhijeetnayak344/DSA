@@ -231,6 +231,7 @@ Every problem is an opportunity to improve my understanding of:
 | ------- |
 | [0204-count-primes](https://github.com/abhijeetnayak344/DSA/tree/master/0204-count-primes) |
 | [0279-perfect-squares](https://github.com/abhijeetnayak344/DSA/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/abhijeetnayak344/DSA/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhijeetnayak344/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/abhijeetnayak344/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0650-2-keys-keyboard](https://github.com/abhijeetnayak344/DSA/tree/master/0650-2-keys-keyboard) |
@@ -605,4 +606,8 @@ Every problem is an opportunity to improve my understanding of:
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abhijeetnayak344/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/abhijeetnayak344/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
