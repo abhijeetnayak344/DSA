@@ -235,6 +235,7 @@ Every problem is an opportunity to improve my understanding of:
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhijeetnayak344/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/abhijeetnayak344/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0650-2-keys-keyboard](https://github.com/abhijeetnayak344/DSA/tree/master/0650-2-keys-keyboard) |
+| [0672-bulb-switcher-ii](https://github.com/abhijeetnayak344/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/abhijeetnayak344/DSA/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/abhijeetnayak344/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/abhijeetnayak344/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -409,6 +410,7 @@ Every problem is an opportunity to improve my understanding of:
 | ------- |
 | [0279-perfect-squares](https://github.com/abhijeetnayak344/DSA/tree/master/0279-perfect-squares) |
 | [0301-remove-invalid-parentheses](https://github.com/abhijeetnayak344/DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/abhijeetnayak344/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/abhijeetnayak344/DSA/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/abhijeetnayak344/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/abhijeetnayak344/DSA/tree/master/1254-number-of-closed-islands) |
@@ -463,6 +465,7 @@ Every problem is an opportunity to improve my understanding of:
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/abhijeetnayak344/DSA/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/abhijeetnayak344/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/abhijeetnayak344/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Binary Indexed Tree
@@ -538,6 +541,7 @@ Every problem is an opportunity to improve my understanding of:
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/abhijeetnayak344/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/abhijeetnayak344/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/abhijeetnayak344/DSA/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/abhijeetnayak344/DSA/tree/master/1267-count-servers-that-communicate) |
