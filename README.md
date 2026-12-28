@@ -267,6 +267,7 @@ Every problem is an opportunity to improve my understanding of:
 | [2256-minimum-average-difference](https://github.com/abhijeetnayak344/DSA/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/abhijeetnayak344/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abhijeetnayak344/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/abhijeetnayak344/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Array
 |  |
 | ------- |
@@ -319,6 +320,7 @@ Every problem is an opportunity to improve my understanding of:
 | [3934-smallest-unique-subarray](https://github.com/abhijeetnayak344/DSA/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/abhijeetnayak344/DSA/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/abhijeetnayak344/DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/abhijeetnayak344/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
